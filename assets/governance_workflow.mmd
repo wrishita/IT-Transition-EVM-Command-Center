@@ -1,0 +1,36 @@
+flowchart TD
+    %% Change Control Board (CCB) & ITIL Cutover Rollback Governance Workflow
+    Start(["CR Raised or Cutover Gate Reached"]) --> Track{"Governance Track?"}
+
+    %% Track A: Change Control Board (CCB)
+    Track -->|"Scope / Cost / Schedule CR"| CRIntake["1. Log Change Request & Impact Analysis<br/>(EVM Delta: BAC, EAC, SPI, CPI, Go-Live)"]
+    CRIntake --> Threshold{"Cost >= $25k OR<br/>Schedule >= 5 Days?"}
+    Threshold -->|"No (Minor Change)"| PMReview["PMO Lead & Tech Lead Review"]
+    Threshold -->|"Yes (Material Change)"| CCBReview["2. Change Control Board (CCB) Review<br/>(Sponsor, CFO, IT Director, BPOs)"]
+    PMReview --> Decision{"Approve CR?"}
+    CCBReview --> Decision
+    Decision -->|"Rejected"| RejectCR["Update CR Status: Rejected<br/>Log Rationale in RAID / Audit Trail"]
+    Decision -->|"Approved"| BaselineUpdate["3. Re-Baseline PV / BAC & Schedule<br/>Update Master EVM & Forecast Go-Live"]
+
+    %% Track B: Go-Live Cutover & Rollback Gate
+    Track -->|"Pre-Go-Live Readiness Gate"| GateCheck["1. Automated Readiness Engine Check<br/>(P1 Blockers = 0? Score >= 90%?)"]
+    GateCheck -->|"NO-GO (Open P1 Blocker)"| HoldCutover["HOLD CUTOVER: Escalate P1 Blockers<br/>Trigger Mitigation & Reschedule Gate"]
+    GateCheck -->|"CONDITIONAL GO (Score 80-89%)"| ExecWaiver["Executive Sponsor Sign-Off &<br/>Compensating Controls Required"]
+    GateCheck -->|"GO (Score >= 90%, 0 P1s)"| ExecuteCutover["2. Execute Cutover Runbook<br/>(Blackout Window & Data Migration)"]
+    ExecWaiver -->|"Waiver Granted"| ExecuteCutover
+    ExecWaiver -->|"Waiver Denied"| HoldCutover
+
+    ExecuteCutover --> SmokeTest{"Post-Cutover Smoke Test<br/>& GL Reconciliation Pass?"}
+    SmokeTest -->|"Pass (Green)"| Hypercare["3. Enter ITIL Hypercare Command Center<br/>(T1/T2/T3 Triage & 5-Day Zero-P1 Exit)"]
+    SmokeTest -->|"Fail at T+4h Checkpoint"| Rollback["TRIGGER ROLLBACK PLAN<br/>Restore Legacy Snapshot & Notify Stakeholders"]
+    Rollback --> PostMortem["Major Incident Post-Mortem &<br/>Revised Cutover CR to CCB"]
+
+    classDef go fill:#ECFDF5,stroke:#10B981,stroke-width:2px,color:#065F46;
+    classDef warn fill:#FFFBEB,stroke:#F59E0B,stroke-width:2px,color:#92400E;
+    classDef stop fill:#FEF2F2,stroke:#EF4444,stroke-width:2px,color:#991B1B;
+    classDef primary fill:#F0FDFA,stroke:#006666,stroke-width:2px,color:#1E293B;
+
+    class Start,CRIntake,PMReview,CCBReview,BaselineUpdate,ExecuteCutover primary;
+    class Threshold,Decision,GateCheck,SmokeTest,ExecWaiver warn;
+    class RejectCR,HoldCutover,Rollback,PostMortem stop;
+    class Hypercare go;

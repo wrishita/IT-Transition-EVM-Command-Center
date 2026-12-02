@@ -1,0 +1,23 @@
+Item_ID,Workstream,Checklist_Item,Owner,Priority,Target_Date,Status,Signoff_Required
+CHK-01,Infrastructure,Production & DR Cloud Environments Load-Tested,M. Chen (Cloud Ops),P1-Blocker,2026-12-10,Completed,True
+CHK-02,Infrastructure,DNS TTL Lowered & Cutover Traffic Routing Verified,M. Chen (Cloud Ops),P2-High,2026-12-16,Completed,False
+CHK-03,Infrastructure,MuleSoft API Gateway Auto-Scaling & Failover Config,R. Patel (Integration),P1-Blocker,2026-12-14,In Progress,True
+CHK-04,Infrastructure,ITIL CMDB Configuration Items & Service Map Updated,S. Rao (ITSM),P3-Medium,2026-12-18,Pending,False
+CHK-05,Infrastructure,Automated Legacy Snapshot & Rollback Script Tested,M. Chen (Cloud Ops),P1-Blocker,2026-12-15,Completed,True
+CHK-06,Data Migration,Customer & Vendor Master Data Deduplication Complete,A. Gomez (Data Lead),P1-Blocker,2026-12-05,Completed,True
+CHK-07,Data Migration,Mock Migration #2 Financial GL Balance Tie-Out (100%),A. Gomez (Data Lead),P1-Blocker,2026-12-15,In Progress,True
+CHK-08,Data Migration,Open Sales Orders & AR/AP Delta Capture Script Validated,A. Gomez (Data Lead),P1-Blocker,2026-12-16,Completed,True
+CHK-09,Data Migration,Historical 5-Year Invoice Archive Indexed in Read-Only Lake,D. Brooks (Vendor),P2-High,2026-12-18,Completed,False
+CHK-10,Data Migration,Data Freeze & Blackout Window Cutover Runbook Timed (<6h),A. Gomez (Data Lead),P2-High,2026-12-17,In Progress,True
+CHK-11,Security & Compliance,SSO SAML 2.0 & MFA Enforced for 100% Provisioned Users,L. Vance (InfoSec),P1-Blocker,2026-12-08,Completed,True
+CHK-12,Security & Compliance,SOX Segregation of Duties (SoD) Matrix Audited & Cleared,L. Vance (InfoSec),P1-Blocker,2026-12-12,Completed,True
+CHK-13,Security & Compliance,External Penetration Test High/Critical Findings Remediated,L. Vance (InfoSec),P2-High,2026-12-14,In Progress,True
+CHK-14,Security & Compliance,PII Encryption-at-Rest & GDPR Retention Policy Verified,L. Vance (InfoSec),P2-High,2026-12-11,Completed,False
+CHK-15,QA/UAT,ERP-to-CRM Order Sync API Zero P1/P2 Defects Certified,K. Nair (QA Lead),P1-Blocker,2026-12-12,Blocked,True
+CHK-16,QA/UAT,Quote-to-Cash End-to-End UAT Regression (98%+ Pass Rate),K. Nair (QA Lead),P1-Blocker,2026-12-16,In Progress,True
+CHK-17,QA/UAT,"Peak Load Simulation (5,000 Concurrent Orders/Hr < 400ms)",K. Nair (QA Lead),P2-High,2026-12-17,Pending,True
+CHK-18,QA/UAT,Post-Cutover Production Smoke Test Checklist Approved,K. Nair (QA Lead),P3-Medium,2026-12-18,Completed,False
+CHK-19,Business Sign-off,VP Finance & Controller Sign-Off on Tax & GL Mapping,E. Thornton (Finance),P1-Blocker,2026-12-18,Pending,True
+CHK-20,Business Sign-off,Sales Operations Super-User Training (>95% Completion),J. Miller (Biz Ops),P2-High,2026-12-14,Completed,False
+CHK-21,Business Sign-off,Hypercare 24/7 War Room Roster & Escalation SLA Signed,S. Rao (ITSM),P2-High,2026-12-15,Completed,True
+CHK-22,Business Sign-off,Customer & Vendor Blackout Window Notice Dispatched,J. Miller (Biz Ops),P3-Medium,2026-12-18,Pending,False

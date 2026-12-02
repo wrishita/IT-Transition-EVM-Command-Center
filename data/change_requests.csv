@@ -1,0 +1,8 @@
+CR_ID,Title,Requested_By,Linked_Phase,Cost_Impact_USD,Schedule_Impact_Days,Status,Risk_Level,Description
+CR-101,Async Retry Queue & Tax Cache for Order Sync API,IT Integration Lead,Build & Integration,38000,5,Pending CCB,High,Re-architect synchronous ERP-to-CRM order sync to event-driven retry queue to resolve UAT timeout bottleneck.
+CR-102,Automated EU Multi-Entity VAT Reconciliation Engine,VP Finance,UAT,45000,7,Pending CCB,Critical,Add automated cross-border VAT ruleset and GL audit report required for EMEA statutory compliance.
+CR-103,Extended 24/7 Vendor Hypercare Staffing (+2 Weeks),ITSM Service Lead,Hypercare,28000,0,Pending CCB,Medium,Retain two Tier-3 vendor integration engineers on standby for an additional 14 days post-Go-Live.
+CR-104,Parallelized Delta ETL Worker Cluster for Cutover,Data Migration Lead,Cutover,18500,-3,Pending CCB,Low,Provision temporary high-memory Spark cluster during cutover weekend to compress data load window by 3 days.
+CR-105,Enterprise SSO SAML 2.0 Hardware MFA Enforcement,CISO / InfoSec,Design,24000,3,Approved,Medium,Approved baseline addition for FIDO2 hardware key enforcement across privileged ERP admin roles.
+CR-106,Legacy 5-Year Invoice Read-Only Lake Indexing,Compliance Officer,Build & Integration,32000,4,Approved,Low,Approved regulatory retention scope to preserve 5 years of historical invoices in searchable cloud lake.
+CR-107,Custom Regional Sales Gamification Leaderboard,EMEA Sales Director,UAT,52000,10,Rejected,High,Rejected by CCB during pre-cutover scope freeze; deferred to Post-Go-Live Phase 2 release backlog.

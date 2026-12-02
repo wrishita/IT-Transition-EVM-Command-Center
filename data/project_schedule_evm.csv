@@ -1,0 +1,31 @@
+Task_ID,Phase,Task_Name,Owner_Team,Baseline_Start,Baseline_End,Actual_Start,Forecast_End,Budget_BAC,Planned_Value_PV,Earned_Value_EV,Actual_Cost_AC,Percent_Complete,Is_Critical_Path,Status
+WBS-1.1,Initiation,Program Charter & Steering Committee Setup,Business,2026-08-03,2026-08-14,2026-08-03,2026-08-14,20000,20000,20000,19500,100,True,Completed
+WBS-1.2,Initiation,Legacy CRM/ERP System Discovery & Inventory,IT,2026-08-03,2026-08-21,2026-08-03,2026-08-21,30000,30000,30000,29500,100,True,Completed
+WBS-1.3,Initiation,Vendor SOW & Cloud Environment Licensing,Vendor,2026-08-10,2026-08-28,2026-08-10,2026-08-28,22000,22000,22000,21500,100,False,Completed
+WBS-1.4,Initiation,Security & Compliance Baseline Assessment,Security,2026-08-12,2026-08-28,2026-08-12,2026-08-28,18000,18000,18000,17500,100,False,Completed
+WBS-2.1,Design,Target Enterprise Data Model & MDM Schema,IT,2026-08-31,2026-09-18,2026-08-31,2026-09-18,38000,38000,38000,39000,100,True,Completed
+WBS-2.2,Design,ERP-to-CRM Order & Billing API Architecture,IT,2026-08-31,2026-09-25,2026-08-31,2026-09-25,42000,42000,42000,44000,100,True,Completed
+WBS-2.3,Design,"SSO, RBAC & Segregation of Duties (SoD) Matrix",Security,2026-09-02,2026-09-21,2026-09-02,2026-09-21,28000,28000,28000,27500,100,False,Completed
+WBS-2.4,Design,Future-State Quote-to-Cash Process Blueprint,Business,2026-09-04,2026-09-25,2026-09-04,2026-09-25,30000,30000,30000,30000,100,True,Completed
+WBS-2.5,Design,UAT Strategy & Automated Test Harness Design,QA,2026-09-07,2026-09-25,2026-09-07,2026-09-25,22000,22000,22000,21500,100,False,Completed
+WBS-3.1,Build & Integration,Cloud CRM Core Configuration & Workflows,Vendor,2026-09-28,2026-10-23,2026-09-28,2026-10-23,65000,65000,65000,66000,100,True,Completed
+WBS-3.2,Build & Integration,ERP General Ledger & Tax Engine Connector,IT,2026-09-28,2026-11-06,2026-09-29,2026-12-10,75000,75000,60000,78000,80,True,Delayed
+WBS-3.3,Build & Integration,Bi-Directional Order Sync Middleware (MuleSoft),IT,2026-10-05,2026-11-06,2026-10-06,2026-12-14,70000,70000,57000,74000,81,True,Delayed
+WBS-3.4,Build & Integration,"ETL Pipelines: Customer, Vendor & Item Master",IT,2026-10-05,2026-11-02,2026-10-05,2026-11-02,55000,55000,55000,54000,100,False,Completed
+WBS-3.5,Build & Integration,SSO SAML 2.0 & Privileged Access Controls,Security,2026-10-12,2026-11-04,2026-10-12,2026-11-04,40000,40000,40000,39000,100,False,Completed
+WBS-3.6,Build & Integration,Automated Regression & API Contract Suite,QA,2026-10-14,2026-11-06,2026-10-14,2026-11-06,45000,45000,45000,44000,100,False,Completed
+WBS-3.7,Build & Integration,Legacy Site Archive & Read-Only Reporting Lake,Vendor,2026-10-12,2026-11-06,2026-10-12,2026-11-06,35000,35000,35000,34500,100,False,Completed
+WBS-3.8,Build & Integration,Custom Analytics Dashboards & Executive KPIs,Business,2026-10-19,2026-11-06,2026-10-19,2026-11-06,35000,35000,35000,34500,100,False,Completed
+WBS-4.1,UAT,Mock Data Migration #1 & GL Reconciliation,IT,2026-11-09,2026-11-20,2026-11-09,2026-11-22,40000,40000,40000,42000,100,True,Completed
+WBS-4.2,UAT,End-to-End Quote-to-Cash UAT Cycle 1,QA,2026-11-16,2026-12-04,2026-11-18,2026-12-18,50000,45000,30000,38000,60,True,At Risk
+WBS-4.3,UAT,API Integration Load & Failover Stress Test,QA,2026-11-23,2026-12-11,2026-11-25,2026-12-24,45000,30000,13500,18500,30,True,At Risk
+WBS-4.4,UAT,Security Penetration Test & SoD Audit,Security,2026-11-23,2026-12-11,2026-11-24,2026-12-14,35000,20000,14000,16000,40,False,In Progress
+WBS-4.5,UAT,Mock Data Migration #2 & Delta Capture Dry Run,IT,2026-11-26,2026-12-15,2026-11-27,2026-12-28,40000,15000,6500,7500,16,True,In Progress
+WBS-4.6,UAT,Business Process Owner (BPO) UAT Sign-Off,Business,2026-12-14,2026-12-18,,2027-01-01,40000,0,0,0,0,True,Not Started
+WBS-5.1,Cutover,Production Blackout & Final Delta Data Load,IT,2026-12-21,2027-01-04,,2027-01-18,50000,0,0,0,0,True,Not Started
+WBS-5.2,Cutover,"DNS Cutover, SSO Activation & Firewall Switch",Security,2027-01-04,2027-01-08,,2027-01-22,35000,0,0,0,0,True,Not Started
+WBS-5.3,Cutover,Post-Cutover Smoke Test & Financial GL Tie-Out,QA,2027-01-08,2027-01-13,,2027-01-27,45000,0,0,0,0,True,Not Started
+WBS-5.4,Cutover,Go-Live Executive Gate & Legacy Decommission,Business,2027-01-13,2027-01-15,,2027-01-29,30000,0,0,0,0,True,Not Started
+WBS-6.1,Hypercare,24/7 Hypercare Command Center & T1/T2/T3 Triage,Vendor,2027-01-16,2027-01-29,,2027-02-12,50000,0,0,0,0,False,Not Started
+WBS-6.2,Hypercare,First Month-End Financial Close & Pipeline Audit,Business,2027-01-18,2027-01-29,,2027-02-12,40000,0,0,0,0,True,Not Started
+WBS-6.3,Hypercare,ITIL Service Desk BAU Handover & CMDB Closure,IT,2027-01-22,2027-01-29,,2027-02-12,30000,0,0,0,0,False,Not Started
